@@ -7,5 +7,5 @@ text: The search gets dearer faster than the chat grows. If it goes on as from 1
   on stops at 131072.
 normative: false
 attrs:
-  evidence: strata-v1 FND-0005
+  evidence: strata-v2 FND-0005
   origin: ai

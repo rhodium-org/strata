@@ -1,10 +1,12 @@
 uid: QST-0001
 type: question
 status: proposed
-title: May the cards be used for an hour?
-text: Timing the parts of a step, the exact settings and a build that reads less
-  needs the two cards that run this model, with the service on them stopped. Only
-  their owner can say when.
+title: May the service be restarted with the engine's clocks on?
+text: With STRATA_DECODE_TIMING=1, STRATA_VERIFY_PROFILE=1 and STRATA_PREFILL_TIMING=1
+  the engine writes after each request what its parts took, which would replace the
+  fit to the log. It slows replies a little. The exact settings need a restart each,
+  and a build that reads less needs the cards to itself. Only the owner of the service
+  can say when.
 normative: false
 links:
 - target: REQ-0008
@@ -14,5 +16,5 @@ links:
   type: relates
   stamp: sha256:84a9e0d0e0a6f08eb19d51b74228379b915ded529f89752b4d7a2ee29a4c1417
 attrs:
-  evidence: strata-v1 FND-0004 FND-0007
+  evidence: strata-v2 FND-0004 FND-0007
   origin: ai

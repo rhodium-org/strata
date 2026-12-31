@@ -7,4 +7,4 @@ text: The attention for replies and the one for prompts load a row once and use 
 normative: true
 attrs:
   origin: ai
-  evidence: strata-v1 FND-0003
+  evidence: strata-v2 FND-0003

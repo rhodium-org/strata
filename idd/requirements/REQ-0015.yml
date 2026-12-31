@@ -1,6 +1,6 @@
 uid: REQ-0015
 type: requirement
-status: deferred
+status: proposed
 title: Read prompts with far tokens in place of the search
 text: While a prompt is read, every token sees its first 256 tokens, the newest 1024
   and 1024 random ones from between, and not those the search would choose. The end
@@ -16,5 +16,5 @@ links:
   stamp: sha256:ea456f868bcf77a0a2fdca1c644418926bbc2baef837b7e3a7e55e5cede08ce6
 attrs:
   priority: could
-  evidence: strata-v1 FND-0006 FND-0007
+  evidence: strata-v2 FND-0006 FND-0007
   origin: ai

@@ -10,5 +10,5 @@ links:
   type: relates
   stamp: sha256:53294e9b4547f98f36ae02a75bbc3da78d0c1359bdee02f1607cc7b662a6d1ca
 attrs:
-  evidence: strata-v1 FND-0005
+  evidence: strata-v2 FND-0005
   origin: ai

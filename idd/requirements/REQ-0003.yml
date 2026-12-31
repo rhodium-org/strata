@@ -6,9 +6,13 @@ text: A method is built when a measurement on a card shows that it could win a t
   or more of a step of a reply, or of the time to read a prompt, at 100000 tokens,
   with its own cost taken off. A log can only show that it could not.
 rationale: Two starts of one service differ by more than a tenth, so less would not
-  be noticed, and an approximation has to be worth its risk. What the parts of a
-  step cost can be fitted to a log only roughly. The assistant proposed the tenth
-  after the first numbers were known; the owner may set another.
+  be noticed, and an approximation has to be worth its risk. The first wording of
+  this rule asked for a tenth by the log, before a method's own cost. By the corrected
+  numbers all methods together pass that for replies (11 to 20%), and far tokens
+  may for prompts (11 to 17%). The rule was changed after that was known, because
+  a fit to a log is too rough to build on, and a gain that is spent on choosing is
+  none. The rule is the assistant's proposal; the owner may prefer the first wording,
+  and then both parked requirements are due.
 normative: true
 links:
 - target: INT-0001

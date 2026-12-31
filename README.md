@@ -1,8 +1,9 @@
 > **About this fork.** Nothing in the engine is changed; it is release v0.2.48 of [Niko1221/Strata](https://github.com/Niko1221/Strata). The fork asks whether
-> looking back at a long chat can be made faster for Qwen4-35B-A3B by reading or searching only a random part of it. So far the answer is: not by enough to
-> build it. The model already reads only about 2,050 tokens per layer, and the engine reads shared keys and values once. What is left to save in a reply at
-> 100,000 tokens is a tenth to a fifth of a step, before a method's own cost. What a change would have to meet, and what is parked and why, is in [idd](idd).
-> The measurements are in [llm-sampling-study](https://github.com/rhodium-org/llm-sampling-study/tree/strata-v1/engines/strata).
+> looking back at a long chat can be made faster for Qwen4-35B-A3B by reading or searching only a random part of it. The methods as they are do not fit: the
+> model already reads only about 2,050 tokens per layer at any length, and the engine reads shared keys and values once. Doing without the model's own search
+> could save a tenth to a fifth of a step of a reply at 100,000 tokens, before the cost of choosing. The log of a running engine cannot settle whether enough
+> is left, so nothing is built. What a change would have to meet, and what is parked and why, is in [idd](idd). The measurements are in
+> [llm-sampling-study](https://github.com/rhodium-org/llm-sampling-study/tree/strata-v2/engines/strata).
 
 <p align="center">
   <picture>

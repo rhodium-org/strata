@@ -1,6 +1,6 @@
 uid: REQ-0014
 type: requirement
-status: deferred
+status: proposed
 title: Choose what a reply reads by memory and chance, without the search
 text: For each new token a layer that looks back reads blocks that lately held much
   of its attention for certain and others at random, weighted, and no more tokens
@@ -19,5 +19,5 @@ links:
   stamp: sha256:ea456f868bcf77a0a2fdca1c644418926bbc2baef837b7e3a7e55e5cede08ce6
 attrs:
   priority: could
-  evidence: strata-v1 FND-0004
+  evidence: strata-v2 FND-0004
   origin: ai
