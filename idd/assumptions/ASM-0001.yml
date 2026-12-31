@@ -1,0 +1,11 @@
+uid: ASM-0001
+type: assumption
+status: proposed
+title: The model itself chooses what it reads
+text: 'Of its 40 layers 10 look back at the chat. For every token each of them scores
+  the whole chat in blocks of 4 tokens and then reads the 2048 best tokens and the
+  unfinished block: 2051 at most, and everything in a shorter chat. The other 30
+  layers carry a state forward and have no past to skip.'
+normative: true
+attrs:
+  origin: ai

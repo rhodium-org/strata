@@ -1,0 +1,13 @@
+uid: TEST-0010
+type: test
+status: proposed
+title: A search for private words before each push
+text: Paths, host names, addresses and personal names, over everything the push adds.
+normative: false
+links:
+- target: REQ-0010
+  type: verifies
+  stamp: sha256:e00410ee0214a11974c98cad8bc711c178b9634bcdf20e878423dfc0a9657d5a
+attrs:
+  origin: ai
+  method: manual

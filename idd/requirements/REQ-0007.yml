@@ -1,0 +1,14 @@
+uid: REQ-0007
+type: requirement
+status: proposed
+title: Say that a method was at work
+text: One line of statistics says how much was read or searched, and how often everything
+  was.
+normative: true
+links:
+- target: RSK-0006
+  type: mitigates
+  stamp: sha256:7b1eb927cf47ebed7e37debc543b24b6c39c0950618a31bb1592834ebe98d262
+attrs:
+  origin: ai
+  priority: must

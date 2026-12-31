@@ -1,0 +1,11 @@
+uid: ASM-0003
+type: assumption
+status: proposed
+title: What does not fit on the card comes from main memory
+text: With --kv-resident N the card keeps N tokens of keys and values for each layer
+  that looks back. For a reply, blocks that are missing are fetched one by one. For
+  a prompt, everything before the part being read is copied again for each of these
+  layers and each part.
+normative: true
+attrs:
+  origin: ai

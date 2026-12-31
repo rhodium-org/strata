@@ -1,0 +1,14 @@
+uid: TEST-0011
+type: test
+status: proposed
+title: Nothing from this fork reached the original project
+text: Its issues, requests and discussions. The push address of the original is switched
+  off in the working copy, and gh is set to the fork.
+normative: false
+links:
+- target: REQ-0011
+  type: verifies
+  stamp: sha256:cf15fa5f595bfea2a48041307bae45c84a3c72a827c1a4de140d68b0cd802792
+attrs:
+  origin: ai
+  method: manual

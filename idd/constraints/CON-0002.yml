@@ -1,0 +1,8 @@
+uid: CON-0002
+type: constraint
+status: proposed
+title: This repository is public
+text: Everything committed, its history included, can be read by anyone.
+normative: true
+attrs:
+  origin: ai

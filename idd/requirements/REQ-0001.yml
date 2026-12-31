@@ -1,0 +1,17 @@
+uid: REQ-0001
+type: requirement
+status: proposed
+title: Without an option, compute as before
+text: Without its option a change alters neither a bit of the output nor the speed.
+normative: true
+links:
+- target: INT-0002
+  type: derives_from
+  stamp: sha256:320c4c14ff8073796ad38e1293b41a74122e3c9ca6b9eceeceb887bb286f0dab
+- target: RSK-0001
+  type: mitigates
+  stamp: sha256:3f25b66f60f3c9c7b958674c28ad80fdb7c2ef13baf0e36d80178d275e34ff40
+attrs:
+  origin: ai
+  priority: must
+reviewed: sha256:d586a0f96eec8a948be720b3978fadb5ac01d1bc01c5012bfb528ec0555f9990

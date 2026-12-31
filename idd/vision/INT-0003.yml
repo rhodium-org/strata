@@ -1,0 +1,9 @@
+uid: INT-0003
+type: intent
+status: proposed
+title: Let anyone check the claims
+text: Whoever reads that something is faster, as good, or not worth building can
+  find the measurement behind it.
+normative: false
+attrs:
+  origin: ai

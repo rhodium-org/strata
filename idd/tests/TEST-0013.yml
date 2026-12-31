@@ -1,0 +1,13 @@
+uid: TEST-0013
+type: test
+status: proposed
+title: Claims link to findings that resolve
+text: tl check with the results of this engine as a source at a fixed version.
+normative: false
+links:
+- target: REQ-0013
+  type: verifies
+  stamp: sha256:f1d3a8236a7fc6a9d0772232b3d6de94006ab3d6882200676f2026747e82074f
+attrs:
+  origin: ai
+  method: manual

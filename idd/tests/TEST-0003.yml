@@ -1,0 +1,14 @@
+uid: TEST-0003
+type: test
+status: proposed
+title: Every method that is not built has its number
+text: The non-goals of this graph say what each could win at most, with the finding
+  it comes from.
+normative: false
+links:
+- target: REQ-0003
+  type: verifies
+  stamp: sha256:7d02c965f8c78f9a37d546f33a8490ae882a8f2644d3274590f2940a4c391400
+attrs:
+  origin: ai
+  method: manual

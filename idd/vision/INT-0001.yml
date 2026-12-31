@@ -1,0 +1,10 @@
+uid: INT-0001
+type: intent
+status: proposed
+title: Answer faster in long chats without changing what is said
+text: The fork asks whether Qwen4-35B-A3B in this engine can do with less work for
+  every token of a long chat, while a reply is written and while a prompt is read.
+  It keeps only what leaves the meaning of complete replies intact.
+normative: false
+attrs:
+  origin: ai

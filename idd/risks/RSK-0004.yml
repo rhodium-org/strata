@@ -1,0 +1,9 @@
+uid: RSK-0004
+type: risk
+status: proposed
+title: Unlike steps are compared
+text: Drafted tokens, replies written side by side and restarts change the time of
+  a step more than the length of the chat does.
+normative: true
+attrs:
+  origin: ai

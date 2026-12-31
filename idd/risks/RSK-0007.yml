@@ -1,0 +1,8 @@
+uid: RSK-0007
+type: risk
+status: proposed
+title: The code of a stranger does something else than it says
+text: The project is young and offers ready-made programs.
+normative: true
+attrs:
+  origin: ai

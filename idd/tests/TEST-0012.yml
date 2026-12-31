@@ -1,0 +1,13 @@
+uid: TEST-0012
+type: test
+status: proposed
+title: Changed files say so
+text: Every file of the original project named by git diff against the release.
+normative: false
+links:
+- target: REQ-0012
+  type: verifies
+  stamp: sha256:a2e21a81269755627660d86542ddbae74e1fb53a68dc021b17d7a51d7c4a30bf
+attrs:
+  origin: ai
+  method: manual

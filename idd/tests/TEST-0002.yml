@@ -1,0 +1,14 @@
+uid: TEST-0002
+type: test
+status: proposed
+title: The split of a step is found again in made-up lines
+text: Lines with known costs for drafts, searching and fetching go through the same
+  scripts as the log, and the scripts find these costs. Part of the study, engines/strata.
+normative: false
+links:
+- target: REQ-0002
+  type: verifies
+  stamp: sha256:0db2ea1493384702558760cf327fa93c4a52d6f760ee7105d297aa7008f6d91d
+attrs:
+  origin: ai
+  method: automated

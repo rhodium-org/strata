@@ -1,0 +1,14 @@
+uid: TEST-0001
+type: test
+status: proposed
+title: The engine is the one of the release
+text: git diff against the release this branch starts from names only this graph
+  and the README.
+normative: false
+links:
+- target: REQ-0001
+  type: verifies
+  stamp: sha256:d586a0f96eec8a948be720b3978fadb5ac01d1bc01c5012bfb528ec0555f9990
+attrs:
+  origin: ai
+  method: manual

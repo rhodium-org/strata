@@ -1,0 +1,8 @@
+uid: CON-0003
+type: constraint
+status: proposed
+title: The cards that run this model have other work
+text: They get no extra load before their owner agrees.
+normative: true
+attrs:
+  origin: ai

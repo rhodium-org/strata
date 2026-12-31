@@ -1,0 +1,13 @@
+uid: REQ-0013
+type: requirement
+status: proposed
+title: Name the evidence for every claim
+text: At a fixed version of the study, results that say no included.
+normative: true
+links:
+- target: INT-0003
+  type: derives_from
+  stamp: sha256:ec3ff2169730eacb225763f919926e308c1617094b099a7dd1c84be17ab6ba61
+attrs:
+  origin: ai
+  priority: must

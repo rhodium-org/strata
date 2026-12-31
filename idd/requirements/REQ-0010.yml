@@ -1,0 +1,14 @@
+uid: REQ-0010
+type: requirement
+status: proposed
+title: Publish nothing private
+text: Texts, paths and names from the owner's computers stay out of commits, checked
+  before each push. Numbers from a log are published as summaries, not line by line.
+normative: true
+links:
+- target: CON-0002
+  type: derives_from
+  stamp: sha256:4ee520ff73492b6af695eb8cd487621fc898e8d1c19358687e1b65073c1a6d8a
+attrs:
+  origin: ai
+  priority: must

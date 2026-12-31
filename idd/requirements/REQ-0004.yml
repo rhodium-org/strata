@@ -1,0 +1,14 @@
+uid: REQ-0004
+type: requirement
+status: proposed
+title: Try the exact way first
+text: Where a setting of the engine removes the same part without changing replies,
+  it is timed before anything approximate is built.
+normative: true
+links:
+- target: RSK-0005
+  type: mitigates
+  stamp: sha256:7d01d056e607aef4d41644e387cf5929e56a6e8bd556edcfb23c65954c5d9fd2
+attrs:
+  origin: ai
+  priority: should

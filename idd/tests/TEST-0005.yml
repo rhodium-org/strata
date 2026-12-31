@@ -1,0 +1,13 @@
+uid: TEST-0005
+type: test
+status: proposed
+title: Rounds in turns
+text: Three rounds at least, with the smallest and largest value shown.
+normative: false
+links:
+- target: REQ-0005
+  type: verifies
+  stamp: sha256:b6a1177a85ce9d07f588fad967fe3123d73f62919f862596ff83434c835c39f3
+attrs:
+  origin: ai
+  method: manual

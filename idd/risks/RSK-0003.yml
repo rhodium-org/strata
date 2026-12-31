@@ -1,0 +1,9 @@
+uid: RSK-0003
+type: risk
+status: proposed
+title: Something is built that cannot pay
+text: The engine is large, and a change to its kernels has to be carried through
+  every release.
+normative: true
+attrs:
+  origin: ai

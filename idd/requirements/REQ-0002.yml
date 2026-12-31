@@ -1,0 +1,24 @@
+uid: REQ-0002
+type: requirement
+status: proposed
+title: Write down first what can be won
+text: 'From steps of the unmodified engine: how their time grows with the chat, and
+  how much of it each method could remove at most. Drafts, restarts and replies written
+  side by side are kept apart.'
+rationale: The assessment of the methods asks for it before anything else. In ferrous-llm
+  the same first step showed that looking back was 185 of 192 ms, here it can show
+  the opposite.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:ea456f868bcf77a0a2fdca1c644418926bbc2baef837b7e3a7e55e5cede08ce6
+- target: RSK-0003
+  type: mitigates
+  stamp: sha256:4bf07710c53adec566730655f6bd99519b1365a618c626d3eb5f3543a8aff6d3
+- target: RSK-0004
+  type: mitigates
+  stamp: sha256:39223bdd4fb972423d1c81eeca0e6bf435c0a4fa2c59acf127609412636b7284
+attrs:
+  origin: ai
+  priority: must

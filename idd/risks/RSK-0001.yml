@@ -1,0 +1,8 @@
+uid: RSK-0001
+type: risk
+status: proposed
+title: A change in the original project breaks code here unseen
+text: It had six releases between 25 and 31 December 2026.
+normative: true
+attrs:
+  origin: ai

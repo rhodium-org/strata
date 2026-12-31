@@ -1,0 +1,14 @@
+uid: REQ-0006
+type: requirement
+status: proposed
+title: Judge an approximation on complete replies, read blind
+text: By two different readers, on meaning, beside replies that differ from the normal
+  ones in rounding only.
+normative: true
+links:
+- target: RSK-0002
+  type: mitigates
+  stamp: sha256:f510adf1f60b8f995cfd2dcdb30f1c4dbbddc6f3a42689fffbb22f5eeae204b8
+attrs:
+  origin: ai
+  priority: must

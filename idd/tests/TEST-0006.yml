@@ -1,0 +1,14 @@
+uid: TEST-0006
+type: test
+status: proposed
+title: Two readers who do not know which is which
+text: On different models, each with the replies in an order of its own, without
+  advice.
+normative: false
+links:
+- target: REQ-0006
+  type: verifies
+  stamp: sha256:52d52075e852f0783272a5e468a8c9cc97a1d94c481deabd1b4a42110589d0fa
+attrs:
+  origin: ai
+  method: manual

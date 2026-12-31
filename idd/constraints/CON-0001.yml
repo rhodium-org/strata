@@ -1,0 +1,9 @@
+uid: CON-0001
+type: constraint
+status: proposed
+title: The MIT licence
+text: The licence and the copyright notice stay, and files that were changed say
+  so.
+normative: true
+attrs:
+  origin: ai

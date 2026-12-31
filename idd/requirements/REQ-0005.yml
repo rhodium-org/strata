@@ -1,0 +1,17 @@
+uid: REQ-0005
+type: requirement
+status: proposed
+title: Compare whole steps, in turns
+text: With the unmodified engine and with the best exact way, on the same card, from
+  the same chat, at several lengths.
+normative: true
+links:
+- target: RSK-0005
+  type: mitigates
+  stamp: sha256:7d01d056e607aef4d41644e387cf5929e56a6e8bd556edcfb23c65954c5d9fd2
+- target: RSK-0004
+  type: mitigates
+  stamp: sha256:39223bdd4fb972423d1c81eeca0e6bf435c0a4fa2c59acf127609412636b7284
+attrs:
+  origin: ai
+  priority: must

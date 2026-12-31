@@ -1,0 +1,14 @@
+uid: TEST-0008
+type: test
+status: proposed
+title: What was taken from the running service
+text: Only lines that begin with "strata serve:" or say that the engine started.
+  No request was sent to it and nothing was started on its cards.
+normative: false
+links:
+- target: REQ-0008
+  type: verifies
+  stamp: sha256:8074c1477df4c0296800315d50edb79797a395c1f08250d86d2db18178a1207d
+attrs:
+  origin: ai
+  method: manual

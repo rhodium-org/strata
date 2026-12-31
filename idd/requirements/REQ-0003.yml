@@ -1,0 +1,22 @@
+uid: REQ-0003
+type: requirement
+status: proposed
+title: Build only what can win a tenth
+text: A method is built when what it could remove at most, before its own cost, is
+  a tenth or more of a step of a reply, or of the time to read a prompt, at 100000
+  tokens.
+rationale: 'Two starts of one service differ by more than a tenth, and a method takes
+  time itself: in ferrous-llm, choosing what to read takes 0.3 to 0.8 ms per token.
+  The assistant proposed this number after the first measurements were known; the
+  owner may set another.'
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:ea456f868bcf77a0a2fdca1c644418926bbc2baef837b7e3a7e55e5cede08ce6
+- target: RSK-0003
+  type: mitigates
+  stamp: sha256:4bf07710c53adec566730655f6bd99519b1365a618c626d3eb5f3543a8aff6d3
+attrs:
+  origin: ai
+  priority: must

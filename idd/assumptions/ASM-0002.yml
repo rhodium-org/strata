@@ -1,0 +1,9 @@
+uid: ASM-0002
+type: assumption
+status: proposed
+title: Keys and values are read once for all heads that share them
+text: The attention for replies and the one for prompts load a row once and use it
+  for all 8 query heads of its key head.
+normative: true
+attrs:
+  origin: ai

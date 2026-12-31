@@ -1,0 +1,13 @@
+uid: TEST-0007
+type: test
+status: proposed
+title: The statistics equal a count made beside them
+text: On a made-up chat small enough to count by hand.
+normative: false
+links:
+- target: REQ-0007
+  type: verifies
+  stamp: sha256:f4190211303a1414cfffcc0ab115179cb936fe79f20da9df2d3f8c6370022ad3
+attrs:
+  origin: ai
+  method: automated

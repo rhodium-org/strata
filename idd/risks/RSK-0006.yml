@@ -1,0 +1,8 @@
+uid: RSK-0006
+type: risk
+status: proposed
+title: A method is silently not used
+text: A silent fallback to the normal attention looks like perfect quality.
+normative: true
+attrs:
+  origin: ai

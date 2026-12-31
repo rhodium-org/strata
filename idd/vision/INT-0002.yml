@@ -1,0 +1,9 @@
+uid: INT-0002
+type: intent
+status: proposed
+title: Stay close to the original project
+text: Its improvements keep reaching this fork, and without an option nobody notices
+  a difference.
+normative: false
+attrs:
+  origin: ai

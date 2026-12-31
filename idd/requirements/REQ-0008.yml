@@ -1,0 +1,14 @@
+uid: REQ-0008
+type: requirement
+status: proposed
+title: Put no load on cards that have other work
+text: Not before their owner agrees. A log may be read, but only lines without anyone's
+  text.
+normative: true
+links:
+- target: CON-0003
+  type: derives_from
+  stamp: sha256:4865a28cd4eda3dde82eae2dfa076319bdafedb8cae861ffe8deee771f8062a9
+attrs:
+  origin: ai
+  priority: must
