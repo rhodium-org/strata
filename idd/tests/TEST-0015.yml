@@ -1,0 +1,14 @@
+uid: TEST-0015
+type: test
+status: proposed
+title: Reading with far tokens is timed beside the exact settings
+text: The clocks of the engine for prompts (STRATA_PREFILL_TIMING=1), and the time
+  to read 100000 tokens, in turns. Then the replies after it, as REQ-0006 asks.
+normative: false
+links:
+- target: REQ-0015
+  type: verifies
+  stamp: sha256:39dd94970ce1868279c3a7c1c802ed5ad3439fbc4d40ff1ea09a54cdb4b0bce3
+attrs:
+  method: manual
+  origin: ai

@@ -1,0 +1,20 @@
+uid: REQ-0015
+type: requirement
+status: deferred
+title: Read prompts with far tokens in place of the search
+text: While a prompt is read, every token sees its first 256 tokens, the newest 1024
+  and 1024 random ones from between, and not those the search would choose. The end
+  of the prompt is read as the model does.
+rationale: Of the 14.0 s to read 100000 tokens, 1.5 to 2.4 (11 to 17%) come from
+  searching and copying a longer text, and this could win most of it at best. Settings
+  of the engine may win the same part without changing a reply, and REQ-0004 puts
+  them first. Parked until they are timed.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:ea456f868bcf77a0a2fdca1c644418926bbc2baef837b7e3a7e55e5cede08ce6
+attrs:
+  priority: could
+  evidence: strata-v1 FND-0006 FND-0007
+  origin: ai

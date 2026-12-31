@@ -2,7 +2,8 @@ uid: REQ-0013
 type: requirement
 status: proposed
 title: Name the evidence for every claim
-text: At a fixed version of the study, results that say no included.
+text: At a fixed version of the study, results that say no included. The attribute
+  evidence of an item names them.
 normative: true
 links:
 - target: INT-0003

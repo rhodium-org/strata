@@ -1,0 +1,14 @@
+uid: NG-0003
+type: non_goal
+status: proposed
+title: Reading a quarter of the chat
+text: That would be 25000 of 100000 tokens in every layer that looks back. The model
+  reads 2050, chosen by a search it was trained with.
+normative: false
+links:
+- target: ASM-0001
+  type: relates
+  stamp: sha256:e5763119fab0ddccbc8f33d4c84f19e7e4334ed6bb4945c96a5b3f151c0b78a8
+attrs:
+  evidence: strata-v1 FND-0002
+  origin: ai

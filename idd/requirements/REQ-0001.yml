@@ -10,7 +10,7 @@ links:
   stamp: sha256:320c4c14ff8073796ad38e1293b41a74122e3c9ca6b9eceeceb887bb286f0dab
 - target: RSK-0001
   type: mitigates
-  stamp: sha256:3f25b66f60f3c9c7b958674c28ad80fdb7c2ef13baf0e36d80178d275e34ff40
+  stamp: sha256:b99e2ece12075c529421eb27c8fadbadb5daf9fc81fb1e4bd5f8b84780c39169
 attrs:
   origin: ai
   priority: must

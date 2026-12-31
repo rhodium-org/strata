@@ -1,0 +1,11 @@
+uid: QST-0002
+type: question
+status: proposed
+title: What about chats of several hundred thousand tokens?
+text: The search gets dearer faster than the chat grows. If it goes on as from 100000
+  to 128000 tokens, it takes a third of a step at 500000. The service this was measured
+  on stops at 131072.
+normative: false
+attrs:
+  evidence: strata-v1 FND-0005
+  origin: ai

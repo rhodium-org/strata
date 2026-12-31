@@ -1,0 +1,8 @@
+uid: NG-0001
+type: non_goal
+status: proposed
+title: Specifying Strata itself
+text: This graph covers what the fork adds and what that relies on.
+normative: false
+attrs:
+  origin: ai

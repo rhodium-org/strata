@@ -1,0 +1,15 @@
+uid: TEST-0014
+type: test
+status: proposed
+title: What the search and the reading cost is timed on a card
+text: The clocks of the engine (STRATA_VERIFY_PROFILE=1) at 10000, 30000 and 100000
+  tokens, and a build that reads 512 tokens instead of 2048 against the release,
+  in turns. Then complete replies, as REQ-0006 asks.
+normative: false
+links:
+- target: REQ-0014
+  type: verifies
+  stamp: sha256:3560469d055e22facbd9ee44067e2edf28e00fbc942f5ef977665a276daf687a
+attrs:
+  method: manual
+  origin: ai

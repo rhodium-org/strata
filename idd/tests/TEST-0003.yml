@@ -1,14 +1,14 @@
 uid: TEST-0003
 type: test
 status: proposed
-title: Every method that is not built has its number
-text: The non-goals of this graph say what each could win at most, with the finding
-  it comes from.
+title: What stands against each method has its number
+text: The non-goals and the parked requirements of this graph say what each method
+  could win, with the finding it comes from.
 normative: false
 links:
 - target: REQ-0003
   type: verifies
-  stamp: sha256:7d02c965f8c78f9a37d546f33a8490ae882a8f2644d3274590f2940a4c391400
+  stamp: sha256:bb53af8364aa71a142683fcb8d9121012bc204cf897f26c6b4845d45f86d2f3a
 attrs:
   origin: ai
   method: manual

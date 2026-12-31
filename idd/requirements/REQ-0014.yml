@@ -1,0 +1,23 @@
+uid: REQ-0014
+type: requirement
+status: deferred
+title: Choose what a reply reads by memory and chance, without the search
+text: For each new token a layer that looks back reads blocks that lately held much
+  of its attention for certain and others at random, weighted, and no more tokens
+  than the model reads. It does not search the chat.
+rationale: 'Without the search, with a quarter of the tokens read and nothing fetched,
+  11 to 13% of a step could be saved at 100000 tokens in the most even start of the
+  engine and 16 to 20% in two others, before the cost of choosing, which was 0.3
+  to 0.8 ms per token in ferrous-llm. The log cannot settle whether a tenth is left.
+  The quality is doubtful: a token would read a fiftieth of the chat, and an eighth
+  was too little for questions about a whole text in a model that reads everything.
+  Parked until the parts of a step are timed on a card.'
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:ea456f868bcf77a0a2fdca1c644418926bbc2baef837b7e3a7e55e5cede08ce6
+attrs:
+  priority: could
+  evidence: strata-v1 FND-0004
+  origin: ai

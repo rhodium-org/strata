@@ -30,6 +30,9 @@ attrs.origin = { type = "enum", values = ["human", "ai", "hybrid"] }
 [types.requirement]
 attrs.priority = { type = "enum", values = ["must", "should", "could"], normative = true }
 attrs.origin   = { type = "enum", values = ["human", "ai", "hybrid"] }
+# findings of engines/strata/idd in https://github.com/rhodium-org/llm-
+# sampling-study, at the tag that stands first
+attrs.evidence = { type = "string" }
 
 [types.nfr]
 attrs.origin = { type = "enum", values = ["human", "ai", "hybrid"] }
@@ -47,11 +50,16 @@ attrs.method = { type = "enum", values = ["automated", "manual"] }
 [types.non_goal]
 normative = false
 attrs.origin = { type = "enum", values = ["human", "ai", "hybrid"] }
+# findings of engines/strata/idd in https://github.com/rhodium-org/llm-
+# sampling-study, at the tag that stands first
+attrs.evidence = { type = "string" }
 
 [links]
 # an item names the finding it rests on
+# the graph with the findings borrows from a sibling by path, so it cannot be a
+# source fetched by url; findings are named in the attribute evidence
 types = ["refines", "verifies", "satisfies", "implements", "relates",
-         "derives_from", "mitigates", "assumes", "supported_by"]
+         "derives_from", "mitigates", "assumes"]
 
 # Type-level link constraints (SR-0084): the item types each link may join.
 # Domain-specific, so left off by default — run `tl shape` to see how your
@@ -112,6 +120,9 @@ severity = "warning"
 [types.assumption]
 # who wrote it
 attrs.origin = { type = "enum", values = ["human", "ai", "hybrid"] }
+# findings of engines/strata/idd in https://github.com/rhodium-org/llm-
+# sampling-study, at the tag that stands first
+attrs.evidence = { type = "string" }
 
 # what we are bound by
 [types.constraint]
@@ -128,3 +139,6 @@ attrs.origin = { type = "enum", values = ["human", "ai", "hybrid"] }
 normative = false
 # who wrote it
 attrs.origin = { type = "enum", values = ["human", "ai", "hybrid"] }
+# findings of engines/strata/idd in https://github.com/rhodium-org/llm-
+# sampling-study, at the tag that stands first
+attrs.evidence = { type = "string" }

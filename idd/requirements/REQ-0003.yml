@@ -2,13 +2,13 @@ uid: REQ-0003
 type: requirement
 status: proposed
 title: Build only what can win a tenth
-text: A method is built when what it could remove at most, before its own cost, is
-  a tenth or more of a step of a reply, or of the time to read a prompt, at 100000
-  tokens.
-rationale: 'Two starts of one service differ by more than a tenth, and a method takes
-  time itself: in ferrous-llm, choosing what to read takes 0.3 to 0.8 ms per token.
-  The assistant proposed this number after the first measurements were known; the
-  owner may set another.'
+text: A method is built when a measurement on a card shows that it could win a tenth
+  or more of a step of a reply, or of the time to read a prompt, at 100000 tokens,
+  with its own cost taken off. A log can only show that it could not.
+rationale: Two starts of one service differ by more than a tenth, so less would not
+  be noticed, and an approximation has to be worth its risk. What the parts of a
+  step cost can be fitted to a log only roughly. The assistant proposed the tenth
+  after the first numbers were known; the owner may set another.
 normative: true
 links:
 - target: INT-0001

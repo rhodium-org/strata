@@ -1,0 +1,13 @@
+uid: NG-0002
+type: non_goal
+status: proposed
+title: Shared reads
+text: The engine has them.
+normative: false
+links:
+- target: ASM-0002
+  type: relates
+  stamp: sha256:d29cfabf7352f08a0647f2452a3d0e49a936cc82d123eb98a6ffbe54670a6040
+attrs:
+  evidence: strata-v1 FND-0003
+  origin: ai

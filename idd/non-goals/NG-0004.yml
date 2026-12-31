@@ -1,0 +1,14 @@
+uid: NG-0004
+type: non_goal
+status: proposed
+title: Leaving out what lies in main memory
+text: Fetching it takes 1% of a step at 100000 tokens. More memory on the card saves
+  that without leaving anything out.
+normative: false
+links:
+- target: ASM-0003
+  type: relates
+  stamp: sha256:53294e9b4547f98f36ae02a75bbc3da78d0c1359bdee02f1607cc7b662a6d1ca
+attrs:
+  evidence: strata-v1 FND-0005
+  origin: ai

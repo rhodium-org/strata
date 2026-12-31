@@ -9,3 +9,4 @@ text: With --kv-resident N the card keeps N tokens of keys and values for each l
 normative: true
 attrs:
   origin: ai
+  evidence: strata-v1 FND-0005 FND-0007

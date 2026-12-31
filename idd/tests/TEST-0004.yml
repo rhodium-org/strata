@@ -2,8 +2,9 @@ uid: TEST-0004
 type: test
 status: proposed
 title: The exact settings are timed
-text: The whole chat on the card, the split choice of the best blocks and the search
-  in two passes, each against the settings in use, at 30000, 60000 and 100000 tokens.
+text: The whole chat on the card, copying ahead (STRATA_KV_PREFETCH=1) and the search
+  in two passes (STRATA_SELECT_TWO_PASS=1), each against the settings in use, for
+  replies at 30000, 60000 and 100000 tokens and for prompts of these lengths.
 normative: false
 links:
 - target: REQ-0004
